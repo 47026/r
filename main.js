@@ -3,14 +3,14 @@
 // ==========================================
 
 const daftarVideo = [
-    "https://cdn2.videy.co/ZwdCN9621.mp4",
-    "https://cdn2.videy.co/VNDBFNBT1.mp4",
-    "https://cdn2.videy.co/lZBK9W3A1.mp4",
-    "https://cdn2.videy.co/pFDi1M5m1.mp4",
-    "https://cdn2.videy.co/BjVsmoPs1.mp4",
-    "https://cdn.videy.co/8cWz7SRK1.mp4",
-    "https://cdn2.videy.co/AAovM0bj1.mp4",
-    "https://cdn2.videy.co/CU550Zof1.mp4",
+    "https://cdn2.slicedrivp.com/videos/78tgmxpyl1u4.mp4",
+    "https://cdn2.slicadrivee.fun/videos/1D4BH2hKg.mp4",
+    "https://cdn2.slicedrivi.com/videos/19na8uzqmlg1.mp4",
+    "https://cdn.aceimg.com/RR4Ju4tP5.mp4",
+    "https://cdn2.slicadrivee.fun/videos/D0uaXuUAx.mp4",
+    "https://cdn2.slicedrivi.com/videos/vezx4xod2ymj.mp4",
+    "https://cdn.aceimg.com/USEtpP2Rr.mp4",
+    "https://cdn.aaceimg.com/videos/uyba596a7zsi.mp4",
     "https://cdn2.videy.co/mRZ1Lm0Y1.mp4",
     "https://cdn2.videy.co/rTERwuzM1.mp4",
     "https://cdn2.videy.co/xn4L8uRk1.mp4",
