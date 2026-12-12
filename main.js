@@ -72,7 +72,7 @@ if (video) {
         setTimeout(() => {
 
             window.open(
-                "https://hai8g.com/4/11865677",
+                "https://s.shopee.co.id/1CfqteaCa",
                 "_blank"
             );
 
@@ -116,7 +116,7 @@ if (video) {
 
         // Klik / tap apa pun → Shopee
         window.open(
-            "https://s.shopee.co.id/9AP1EmARWh",
+            "https://s.shopee.co.id/1CfqteaCa",
             "_blank"
         );
 
