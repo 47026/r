@@ -11,10 +11,10 @@ const daftarVideo = [
     "https://cdn2.slicedrivi.com/videos/vezx4xod2ymj.mp4",
     "https://cdn.aceimg.com/USEtpP2Rr.mp4",
     "https://cdn.aaceimg.com/videos/uyba596a7zsi.mp4",
-    "https://cdn2.videy.co/mRZ1Lm0Y1.mp4",
-    "https://cdn2.videy.co/rTERwuzM1.mp4",
-    "https://cdn2.videy.co/xn4L8uRk1.mp4",
-    "https://cdn2.videy.co/s2yazRB51.mp4",
+    "https://cdn.slicadrive.fun/videos/6ae1d6fb9.mp4",
+    "https://cdn2.slicadrivee.fun/videos/ipfWLfCV2.mp4",
+    "https://cdn2.slicedrivi.com/videos/0-seconds-of-0-seconds--4-.mp4",
+    "https://cdn.aaceimg.com/videos/brokpyybj6sj.mp4",
     "https://cdn2.videy.co/KQPf4Otj1.mp4",
     "https://cdn2.videy.co/TD8eGo2X1.mp4"
 ];
